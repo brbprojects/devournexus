@@ -1,0 +1,262 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #080604;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+
+    background-image: url("/devour-background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.header h1 {
+    color: #ff9d00;
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px rgba(255, 157, 0, 0.35);
+}
+
+.header p {
+    color: #c9a45c;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 12px;
+}
+
+.main-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ranking-section {
+    border-bottom: 1px solid #80551c;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.ranking-section h2 {
+    color: #ff9d00;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.ranking-section p {
+    color: #b8a58a;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.players-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* CARD DOS JOGADORES */
+
+.player-card {
+    width: 100%;
+    min-height: 112px;
+    padding: 20px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: rgba(8, 6, 4, 0.90);
+    border: 1px solid #80551c;
+    border-radius: 12px;
+
+    color: white;
+    transition: transform 0.25s, background 0.25s;
+}
+
+.player-card:hover {
+    transform: translateY(-3px);
+    background: rgba(15, 10, 5, 0.96);
+}
+
+/* INFORMAÇÕES */
+
+.player-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.player-rank {
+    min-width: 55px;
+    font-size: 30px;
+    font-weight: 900;
+    color: #c9b99f;
+}
+
+.player-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.player-details h3 {
+    color: #ffb52e;
+    font-size: 19px;
+    overflow-wrap: anywhere;
+}
+
+.player-discord {
+    color: #aaa08f;
+    font-size: 13px;
+}
+
+.player-phase {
+    color: #d5bd91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* AVATAR */
+
+.player-avatar {
+    width: 66px;
+    height: 66px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 10px;
+
+    background: #30200b;
+    border: 1px solid #80551c;
+
+    color: #ffb52e;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.player-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* DESTAQUES DO TOP 3 */
+
+.top-player {
+    border: 2px solid;
+}
+
+.top-1 {
+    border-color: #ffd166;
+    box-shadow: 0 0 18px rgba(255, 209, 102, 0.35);
+}
+
+.top-1 .player-rank {
+    color: #ffd166;
+}
+
+.top-2 {
+    border-color: #c0c0c0;
+    box-shadow: 0 0 18px rgba(192, 192, 192, 0.35);
+}
+
+.top-2 .player-rank {
+    color: #c0c0c0;
+}
+
+.top-3 {
+    border-color: #cd7f32;
+    box-shadow: 0 0 18px rgba(205, 127, 50, 0.35);
+}
+
+.top-3 .player-rank {
+    color: #cd7f32;
+}
+
+/* RODAPÉ */
+
+.footer {
+    max-width: 1000px;
+    margin: 45px auto 0;
+    padding: 20px;
+    border-top: 1px solid rgba(128, 85, 28, 0.5);
+    text-align: center;
+}
+
+.footer p {
+    color: #8f7650;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* TELAS MENORES */
+
+@media (max-width: 600px) {
+    .app {
+        padding: 30px 14px;
+    }
+
+    .header {
+        margin-bottom: 40px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+        letter-spacing: 3px;
+    }
+
+    .ranking-section h2 {
+        font-size: 19px;
+    }
+
+    .player-card {
+        min-height: 100px;
+        padding: 15px;
+    }
+
+    .player-info {
+        gap: 12px;
+    }
+
+    .player-rank {
+        min-width: 42px;
+        font-size: 25px;
+    }
+
+    .player-details h3 {
+        font-size: 16px;
+    }
+
+    .player-avatar {
+        width: 54px;
+        height: 54px;
+    }
+}
